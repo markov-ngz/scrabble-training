@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ScrabbleTraining</string>
+    <string name="nav_home">Accueil</string>
+    <string name="nav_search">Recherche</string>
+    <string name="nav_daily">Quotidien</string>
+    <string name="nav_training">Entraînement</string>
+
+    <string name="dictionary_version">Version Scrabble : ODS9 (FR)</string>
+    <string name="check_word_placeholder">Vérifier un mot...</string>
+    <string name="check_word_button">VÉRIFIER LE MOT</string>
+    <string name="clear_input">Effacer la saisie</string>
+    <string name="valid_word">Mot valide</string>
+    <string name="invalid_word">Mot invalide</string>
+    <string name="language_english">English</string>
+    <string name="language_french">Français</string>
+
+    <string name="search_words_title">RECHERCHE DE MOTS</string>
+    <string name="search_mode_label">Mode de recherche</string>
+    <string name="order_results_label">Trier les résultats</string>
+    <string name="search_mode_start_with">Commence par</string>
+    <string name="search_mode_end_with">Finit par</string>
+    <string name="search_mode_middle_in">Contient</string>
+    <string name="search_mode_with_chars">Avec ces lettres</string>
+    <string name="order_alphabetical">Alphabétique</string>
+    <string name="order_size">Taille</string>
+    <string name="enter_letters_placeholder">Saisir des lettres...</string>
+    <string name="search_button">RECHERCHER</string>
+    <string name="reset_button">RÉINITIALISER</string>
+    <string name="how_it_works">COMMENT ÇA MARCHE</string>
+    <string name="guide_start_with">Mots commençant par vos lettres.</string>
+    <string name="guide_end_with">Mots se terminant par vos lettres.</string>
+    <string name="guide_middle_in">Mots contenant vos lettres.</string>
+    <string name="guide_with_chars">Mots formés avec vos lettres (anagramme).</string>
+    <string name="guide_example_start_with">ex. APP -&gt; APPLE</string>
+    <string name="guide_example_end_with">ex. LE -&gt; APPLE</string>
+    <string name="guide_example_middle_in">ex. PPL -&gt; APPLE</string>
+    <string name="guide_example_with_chars">ex. AELPP -&gt; APPLE</string>
+    <string name="result_limit">Seuls les 50 premiers résultats sont affichés.</string>
+    <string name="results_title">RÉSULTATS</string>
+    <string name="showing_results">Affichage de %1$d résultats sur %2$d</string>
+    <string name="search_error">Une erreur est survenue lors de la recherche. Veuillez réessayer.</string>
+    <string name="no_results">Aucun résultat trouvé.</string>
+
+    <string name="training_title">ENTRAÎNEMENT</string>
+    <string name="daily_challenge_title">DÉFI DU JOUR</string>
+    <string name="number_of_tiles">Nombre de tuiles</string>
+    <string name="number_of_draws">Nombre de tirages</string>
+    <string name="generate_draws">GÉNÉRER LES TIRAGES</string>
+    <string name="draw_label">TIRAGE %1$d</string>
+    <string name="enter_word_placeholder">Saisir un mot...</string>
+    <string name="submit">VALIDER</string>
+    <string name="submitted_words">Mots proposés</string>
+    <string name="found_words">Mots trouvés : %1$d / %2$d</string>
+    <string name="reveal_solutions">RÉVÉLER LES SOLUTIONS</string>
+    <string name="outcome_valid">✓ Mot valide</string>
+    <string name="outcome_invalid">✗ Mot invalide</string>
+    <string name="outcome_duplicate">✗ Déjà trouvé</string>
+    <string name="generate_error">Une erreur est survenue lors de la génération des tirages. Veuillez réessayer.</string>
+    <string name="daily_error">Une erreur est survenue lors du chargement des tirages du jour.</string>
+    <string name="reset_answers">RÉINITIALISER LES RÉPONSES</string>
+    <string name="retry">RÉESSAYER</string>
+    <string name="decrease_value">Diminuer %1$s</string>
+    <string name="increase_value">Augmenter %1$s</string>
+</resources>

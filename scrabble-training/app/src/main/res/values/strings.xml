@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ScrabbleTraining</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_daily">Daily</string>
+    <string name="nav_training">Training</string>
+
+    <string name="dictionary_version">Scrabble Version: NASPA6 (EN)</string>
+    <string name="check_word_placeholder">Check a word...</string>
+    <string name="check_word_button">CHECK WORD</string>
+    <string name="clear_input">Clear input</string>
+    <string name="valid_word">Valid word</string>
+    <string name="invalid_word">Invalid word</string>
+    <string name="language_english">English</string>
+    <string name="language_french">Français</string>
+
+    <string name="search_words_title">SEARCH WORDS</string>
+    <string name="search_mode_label">Search mode</string>
+    <string name="order_results_label">Order results</string>
+    <string name="search_mode_start_with">Starts with</string>
+    <string name="search_mode_end_with">Ends with</string>
+    <string name="search_mode_middle_in">Middle in</string>
+    <string name="search_mode_with_chars">With chars</string>
+    <string name="order_alphabetical">Alphabetical</string>
+    <string name="order_size">Size</string>
+    <string name="enter_letters_placeholder">Enter letters...</string>
+    <string name="search_button">SEARCH</string>
+    <string name="reset_button">RESET</string>
+    <string name="how_it_works">HOW IT WORKS</string>
+    <string name="guide_start_with">Words starting with your letters.</string>
+    <string name="guide_end_with">Words ending with your letters.</string>
+    <string name="guide_middle_in">Words containing your letters.</string>
+    <string name="guide_with_chars">Words formed with your letters (anagram).</string>
+    <string name="guide_example_start_with">e.g. APP -&gt; APPLE</string>
+    <string name="guide_example_end_with">e.g. LE -&gt; APPLE</string>
+    <string name="guide_example_middle_in">e.g. PPL -&gt; APPLE</string>
+    <string name="guide_example_with_chars">e.g. AELPP -&gt; APPLE</string>
+    <string name="result_limit">Only the first 50 results are shown.</string>
+    <string name="results_title">RESULTS</string>
+    <string name="showing_results">Showing %1$d of %2$d results</string>
+    <string name="search_error">An error occurred while searching. Please try again.</string>
+    <string name="no_results">No results found.</string>
+
+    <string name="training_title">TRAINING</string>
+    <string name="daily_challenge_title">DAILY CHALLENGE</string>
+    <string name="number_of_tiles">Number of tiles</string>
+    <string name="number_of_draws">Number of draws</string>
+    <string name="generate_draws">GENERATE DRAWS</string>
+    <string name="draw_label">DRAW %1$d</string>
+    <string name="enter_word_placeholder">Enter a word...</string>
+    <string name="submit">SUBMIT</string>
+    <string name="submitted_words">Submitted words</string>
+    <string name="found_words">Found words: %1$d / %2$d</string>
+    <string name="reveal_solutions">REVEAL SOLUTIONS</string>
+    <string name="outcome_valid">✓ Valid word</string>
+    <string name="outcome_invalid">✗ Invalid word</string>
+    <string name="outcome_duplicate">✗ Already found</string>
+    <string name="generate_error">An error occurred while generating draws. Please try again.</string>
+    <string name="daily_error">An error occurred while loading the daily draws.</string>
+    <string name="reset_answers">RESET ANSWERS</string>
+    <string name="retry">RETRY</string>
+    <string name="decrease_value">Decrease %1$s</string>
+    <string name="increase_value">Increase %1$s</string>
+</resources>
